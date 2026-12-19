@@ -3,240 +3,263 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vinícius Barbosa | Composer · Sound Designer · Music Producer</title>
-<meta name="description" content="Portfolio of Vinícius Barbosa: music composition, sound design, game audio, film scores and music production.">
+<title>Vinícius Barbosa | Music Composer, Beats & Sound Design</title>
+<meta name="description" content="Portfolio of Vinícius Barbosa: music composition, beats and sound design for games, films and creative projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f5f7;--paper:#fff;--ink:#202b36;--muted:#687786;--line:#dce3e9;--accent:#52769a;--accent-soft:#eaf0f5;--max:1040px}
+:root{--bg:#0f1a2b;--panel:#16243a;--line:#2a3b58;--ink:#eaf0f8;--muted:#a3b3c9;--accent:#ffb84d;--max:960px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding:22px 18px;-webkit-font-smoothing:antialiased}
-.wrap{max-width:var(--max);margin:auto}
-.topbar{display:flex;justify-content:flex-end;margin-bottom:20px}
-.lang{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 13px;color:var(--muted);font:600 .85rem inherit}
-nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:26px}
-.tab{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:10px 17px;border-radius:999px;font:600 .88rem inherit;cursor:pointer;transition:.2s}
-.tab:hover{border-color:var(--accent);color:var(--ink)}
-.tab.active{background:var(--ink);border-color:var(--ink);color:white}
-.hero{text-align:center;padding:38px 20px 46px}
-.monogram{width:76px;height:76px;margin:0 auto 18px;border-radius:24px;background:var(--ink);color:white;display:grid;place-items:center;font-size:1.65rem;font-weight:800;letter-spacing:-2px}
-h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.12;letter-spacing:-1.8px}
-.role{color:var(--accent);font-size:.92rem;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;margin-top:12px}
-.intro{max-width:680px;margin:18px auto 0;color:var(--muted);font-size:1.03rem}
-.page{display:none}.page.active{display:block}
-.section{margin:0 0 22px}
-.section-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.section-head:before{content:"";width:4px;height:25px;background:var(--accent);border-radius:3px}
-h2{font-size:1.35rem;letter-spacing:-.4px}
-h3{font-size:1.08rem;line-height:1.35;margin-bottom:8px}
-p{color:var(--muted)}
-.panel,.project,.platform{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:25px;box-shadow:0 8px 24px rgba(25,40,55,.035)}
-.panel p+p{margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.tile{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:21px}
-.tile .eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:1px;color:var(--accent);font-weight:800;margin-bottom:9px}
-.tile p{font-size:.93rem}
-.project{margin-bottom:16px}
-.project p{margin:8px 0 15px}
-a.link{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px solid #b7c8d7;padding-bottom:2px}
-a.link:hover{color:var(--ink);border-color:var(--ink)}
-.frame{height:590px;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:15px}
-.frame iframe{width:100%;height:100%;border:0}
-.platforms{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.platform{text-align:center;padding:22px 15px}
-.platform a{font-weight:700;color:var(--accent);text-decoration:none}
-.platform a:hover{color:var(--ink)}
-.note{font-size:.85rem;margin-top:13px}
-footer{text-align:center;color:var(--muted);font-size:.83rem;border-top:1px solid var(--line);padding:28px 10px 8px;margin-top:55px}
-@media(max-width:680px){body{padding:12px}.hero{padding:25px 12px 32px}.grid,.platforms{grid-template-columns:1fr}.panel,.project{padding:20px}.tab{padding:9px 13px;font-size:.8rem}.frame{height:480px}}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Instrument Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3,.brand{font-family:'Bricolage Grotesque','Instrument Sans',sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0 10px}
+.brand{font-weight:700;font-size:1.1rem;letter-spacing:-.2px}
+.lang{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:500 .9rem 'Instrument Sans',sans-serif;cursor:pointer}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:600 1rem 'Instrument Sans',sans-serif;padding:14px 16px 11px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+
+.page{display:none;padding:56px 0 24px}
+.page.active{display:block}
+
+/* Home */
+.hero h1{font-size:clamp(2.4rem,7.2vw,4.8rem);font-weight:800;line-height:1.04;letter-spacing:-.035em;max-width:15ch}
+.hero .lead{max-width:56ch;color:var(--muted);font-size:1.12rem;margin-top:22px}
+.wave{display:block;width:100%;height:84px;margin:40px 0 8px}
+.wave rect{fill:var(--line)}
+.wave rect.hi{fill:var(--accent)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{font:600 .98rem 'Instrument Sans',sans-serif;padding:12px 20px;border-radius:10px;cursor:pointer;border:1px solid var(--line);background:none;color:var(--ink)}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#1a1405}
+.btn.primary:hover{filter:brightness(1.08)}
+
+h2.title{font-size:1.5rem;letter-spacing:-.02em;margin:64px 0 6px}
+.sub{color:var(--muted);max-width:56ch}
+.areas{margin-top:22px;border-top:1px solid var(--line)}
+.area{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:10px 40px;padding:26px 0;border-bottom:1px solid var(--line)}
+.area h3{font-size:1.3rem;letter-spacing:-.015em}
+.area p{color:var(--muted)}
+
+/* Projects / Platforms */
+.page-head h2{font-size:clamp(1.9rem,4.5vw,2.7rem);letter-spacing:-.03em;font-weight:800}
+.page-head p{color:var(--muted);margin-top:10px;max-width:56ch}
+.list{margin-top:34px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:8px 40px;padding:26px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:1.3rem;letter-spacing:-.015em}
+.role{display:inline-block;margin-top:8px;font-size:.85rem;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:2px 11px}
+.row p{color:var(--muted)}
+.row p strong{color:var(--ink);font-weight:600}
+.ext{display:inline-block;margin-top:12px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:1px}
+.ext:hover{color:var(--accent)}
+
+a.platform{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none}
+a.platform span.name{font:800 clamp(1.7rem,5vw,2.6rem)/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em}
+a.platform span.go{color:var(--muted);font-weight:600;white-space:nowrap}
+a.platform:hover .name,a.platform:hover .go{color:var(--accent)}
+
+a.mail{display:inline-block;margin-top:20px;font:800 clamp(1.2rem,4.4vw,2rem)/1.2 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid var(--accent);padding-bottom:3px;word-break:break-all}
+a.mail:hover{color:var(--accent)}
+
+footer{margin-top:72px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+
+@media(max-width:680px){
+  .page{padding-top:38px}
+  .area,.row{grid-template-columns:1fr}
+  .wave{height:64px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="topbar">
+  <header>
+    <div class="brand">Vinícius Barbosa</div>
     <select class="lang" id="langSelect" aria-label="Language" onchange="setLanguage(this.value)">
-      <option value="en" selected>English</option><option value="pt">Português</option><option value="es">Español</option>
+      <option value="en">English</option><option value="pt">Português</option><option value="es">Español</option>
     </select>
-  </div>
-  <nav aria-label="Main navigation">
-    <button class="tab active" data-page="home" data-i18n="nav_home" onclick="showPage('home',this)">Home</button>
-    <button class="tab" data-page="game" data-i18n="nav_game" onclick="showPage('game',this)">Game Audio</button>
-    <button class="tab" data-page="composition" data-i18n="nav_composition" onclick="showPage('composition',this)">Music Composition</button>
-    <button class="tab" data-page="production" data-i18n="nav_production" onclick="showPage('production',this)">Beats & Production</button>
-    <button class="tab" data-page="platforms" data-i18n="nav_platforms" onclick="showPage('platforms',this)">Platforms</button>
-  </nav>
-
-  <header class="hero">
-    <div class="monogram">VB</div>
-    <h1>Vinícius Barbosa</h1>
-    <div class="role" data-i18n="role">Composer · Sound Designer · Music Producer</div>
-    <p class="intro" data-i18n="intro">Composition, sound design and music production for games, films and other creative projects.</p>
   </header>
-
-  <main>
-    <section id="home" class="page active">
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="about_title">About</h2></div>
-        <p data-i18n="about_text">Composer and music producer specializing in experimental, classical and modern soundtracks, as well as Brazilian rhythms. I create music for different styles and projects, always seeking to build a unique sonic identity.</p>
-      </div>
-      <div class="section">
-        <div class="section-head"><h2 data-i18n="areas_title">Areas of work</h2></div>
-        <div class="grid">
-          <article class="tile"><div class="eyebrow" data-i18n="area_game_tag">Interactive audio</div><h3 data-i18n="area_game_title">Game Audio & Sound Design</h3><p data-i18n="area_game_text">Sound design and sound effects, alongside music for game experiences.</p></article>
-          <article class="tile"><div class="eyebrow" data-i18n="area_score_tag">Original music</div><h3 data-i18n="area_score_title">Music Composition</h3><p data-i18n="area_score_text">Game soundtracks, film and short-film scores, ambient music and Brazilian music.</p></article>
-          <article class="tile"><div class="eyebrow" data-i18n="area_prod_tag">Music production</div><h3 data-i18n="area_prod_title">Beats & Music Production</h3><p data-i18n="area_prod_text">Arrangement, recording, mixing and finalization of musical compositions.</p></article>
-        </div>
-      </div>
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="projects_preview_title">Selected projects</h2></div>
-        <p data-i18n="projects_preview_text">Explore the game projects and audio work in the Game Audio section, or listen to music through the platforms page.</p>
-      </div>
-    </section>
-
-    <section id="game" class="page">
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="game_intro_title">Game Audio & Sound Design</h2></div>
-        <p data-i18n="game_intro_text">Projects involving game composition, sound effects and audio participation.</p>
-      </div>
-      <article class="project">
-        <h3>ResoPuzzle</h3>
-        <p data-i18n="reso_desc">A game project featuring my sound composition and participation.</p>
-        <div class="frame"><iframe src="https://tornzyy.github.io/resopuzzle/" title="ResoPuzzle"></iframe></div>
-      </article>
-      <article class="project">
-        <h3>Dead Man's Jackpot</h3>
-        <p data-i18n="dead_desc">Game developed by <strong>Itallo Casimiro</strong> from <strong>Game Chip's Studios</strong>, in which I participated as a composer. A casino and Wild West themed roguelike based on cards and dice rolls.</p>
-        <a class="link" href="https://itallo-casimiro.itch.io/dead-mans-jackpot" target="_blank" rel="noopener noreferrer" data-i18n="dead_link">View on itch.io ↗</a>
-      </article>
-      <article class="project">
-        <h3>Blank</h3>
-        <p data-i18n="blank_desc">Game project featuring my sound effects work.</p>
-        <a class="link" href="https://blank-game.itch.io/blank" target="_blank" rel="noopener noreferrer" data-i18n="blank_link">View on itch.io ↗</a>
-      </article>
-      <article class="project">
-        <h3>Totally Human</h3>
-        <p data-i18n="human_desc">A first-person game full of unexpected situations, strange characters and suspicious moments. I participated in this project.</p>
-        <a class="link" href="https://kaufk.itch.io/totally-human" target="_blank" rel="noopener noreferrer" data-i18n="human_link">View on itch.io ↗</a>
-      </article>
-      <article class="project">
-        <h3>Christmas Tree Simulator</h3>
-        <p data-i18n="christmas_desc">A cozy game project I participated in.</p>
-        <a class="link" href="https://store.steampowered.com/app/5141830/Christmas_Tree_Simulator/" target="_blank" rel="noopener noreferrer" data-i18n="christmas_link">View on Steam ↗</a>
-      </article>
-    </section>
-
-    <section id="composition" class="page">
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="composition_title">Music Composition</h2></div>
-        <p data-i18n="composition_intro">Composition for different styles and projects, with a focus on building a distinct sonic identity.</p>
-      </div>
-      <div class="grid">
-        <article class="tile"><div class="eyebrow" data-i18n="comp_1_tag">Brazilian music</div><h3 data-i18n="comp_1_title">Brazilian Music</h3><p data-i18n="comp_1_text">Composition and arrangements inspired by the richness of Brazilian musical rhythms, combining tradition and modernity.</p></article>
-        <article class="tile"><div class="eyebrow" data-i18n="comp_2_tag">Games</div><h3 data-i18n="comp_2_title">Game Soundtracks</h3><p data-i18n="comp_2_text">Dynamic music for menus, exploration, combat, suspense, romance and cinematic cutscenes.</p></article>
-        <article class="tile"><div class="eyebrow" data-i18n="comp_3_tag">Film</div><h3 data-i18n="comp_3_title">Film & Short Scores</h3><p data-i18n="comp_3_text">Composition aimed at enhancing emotions and supporting visual storytelling.</p></article>
-        <article class="tile"><div class="eyebrow" data-i18n="comp_4_tag">Atmosphere</div><h3 data-i18n="comp_4_title">Ambient Music</h3><p data-i18n="comp_4_text">Immersive tracks for environments, meditation, exploration and interactive experiences.</p></article>
-      </div>
-    </section>
-
-    <section id="production" class="page">
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="production_title">Beats & Music Production</h2></div>
-        <p data-i18n="production_text">Music production work, including arrangement, recording, mixing and finalization of compositions.</p>
-      </div>
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="soundcloud_title">Listen to my productions</h2></div>
-        <p data-i18n="production_platforms_text">Find my music and productions on the platforms below.</p>
-        <p style="margin-top:15px"><a class="link" href="https://on.soundcloud.com/Qscum2rJpWQlpoEhK5" target="_blank" rel="noopener noreferrer">SoundCloud ↗</a></p>
-        <p style="margin-top:12px"><a class="link" href="https://audiomack.com/ovinimaluco" target="_blank" rel="noopener noreferrer">Audiomack ↗</a></p>
-        <p style="margin-top:12px"><a class="link" href="https://youtube.com/@viniciusbarbosa-q8h?si=1sa4TMcVC2PTXyYR" target="_blank" rel="noopener noreferrer">YouTube ↗</a></p>
-      </div>
-    </section>
-
-    <section id="platforms" class="page">
-      <div class="panel section">
-        <div class="section-head"><h2 data-i18n="platforms_title">Platforms</h2></div>
-        <p data-i18n="platforms_text">Listen to my work and follow my productions on these platforms.</p>
-      </div>
-      <div class="platforms">
-        <div class="platform"><h3>Audiomack</h3><a href="https://audiomack.com/ovinimaluco" target="_blank" rel="noopener noreferrer" data-i18n="listen">Listen ↗</a></div>
-        <div class="platform"><h3>SoundCloud</h3><a href="https://on.soundcloud.com/Qscum2rJpWQlpoEhK5" target="_blank" rel="noopener noreferrer" data-i18n="listen">Listen ↗</a></div>
-        <div class="platform"><h3>YouTube</h3><a href="https://youtube.com/@viniciusbarbosa-q8h?si=1sa4TMcVC2PTXyYR" target="_blank" rel="noopener noreferrer" data-i18n="visit_channel">Visit channel ↗</a></div>
-      </div>
-    </section>
-  </main>
-  <footer>© 2026 <strong>Vinícius Barbosa</strong>. <span data-i18n="rights">All rights reserved.</span></footer>
 </div>
+
+<nav aria-label="Main">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="tab-home" aria-controls="home" aria-selected="true" data-i18n="nav_home" onclick="showPage('home')">Home</button>
+    <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" data-i18n="nav_projects" onclick="showPage('projects')">Projects</button>
+    <button class="tab" role="tab" id="tab-platforms" aria-controls="platforms" aria-selected="false" data-i18n="nav_platforms" onclick="showPage('platforms')">Platforms</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="home" class="page active" role="tabpanel" aria-labelledby="tab-home">
+    <div class="hero">
+      <h1 data-i18n="hero_title">Music, beats and sound design.</h1>
+      <p class="lead" data-i18n="hero_lead">I'm Vinícius Barbosa. I compose, produce and design sound for games, films and other creative projects.</p>
+      <svg class="wave" id="wave" viewBox="0 0 960 84" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="cta">
+        <button class="btn primary" data-i18n="cta_projects" onclick="showPage('projects')">See my projects</button>
+        <button class="btn" data-i18n="cta_listen" onclick="showPage('platforms')">Listen to my music</button>
+      </div>
+    </div>
+
+    <h2 class="title" data-i18n="areas_title">What I do</h2>
+    <p class="sub" data-i18n="areas_sub">Three areas, so you can quickly find what your project needs.</p>
+    <div class="areas">
+      <article class="area">
+        <h3 data-i18n="a1_title">Music composition</h3>
+        <p data-i18n="a1_text">Soundtracks for games, films and short films, and original music in different styles: experimental, classical, modern, ambient and Brazilian rhythms.</p>
+      </article>
+      <article class="area">
+        <h3 data-i18n="a2_title">Beats</h3>
+        <p data-i18n="a2_text">Original beats and music production, from arrangement and recording to mixing and finishing.</p>
+      </article>
+      <article class="area">
+        <h3 data-i18n="a3_title">Sound design & SFX</h3>
+        <p data-i18n="a3_text">Sound effects and sound design that give games and other projects their own sonic identity.</p>
+      </article>
+    </div>
+
+    <h2 class="title" data-i18n="contact_title">Contact</h2>
+    <p class="sub" data-i18n="contact_sub">Tell me about your project and what you need.</p>
+    <a class="mail" href="mailto:viniciusprofissional013@gmail.com?subject=Portf%C3%B3lio%20-%20Contato">viniciusprofissional013@gmail.com</a>
+  </section>
+
+  <section id="projects" class="page" role="tabpanel" aria-labelledby="tab-projects">
+    <div class="page-head">
+      <h2 data-i18n="projects_title">Projects</h2>
+      <p data-i18n="projects_sub">Games I worked on, with my role in each one.</p>
+    </div>
+    <div class="list">
+      <article class="row">
+        <div><h3>Dead Man's Jackpot</h3><span class="role" data-i18n="role_comp">Composition</span></div>
+        <div><p data-i18n="dead_desc">Developed by <strong>Itallo Casimiro</strong> of <strong>Game Chip's Studios</strong>. A casino and Wild West roguelike based on cards and dice rolls.</p>
+        <a class="ext" href="https://itallo-casimiro.itch.io/dead-mans-jackpot" target="_blank" rel="noopener noreferrer" data-i18n="link_itch">View on itch.io ↗</a></div>
+      </article>
+      <article class="row">
+        <div><h3>ResoPuzzle</h3><span class="role" data-i18n="role_comp">Composition</span></div>
+        <div><p data-i18n="reso_desc">A game project with my sound composition and participation.</p>
+        <a class="ext" href="https://tornzyy.github.io/resopuzzle/" target="_blank" rel="noopener noreferrer" data-i18n="link_site">Open the game ↗</a></div>
+      </article>
+      <article class="row">
+        <div><h3>Blank</h3><span class="role" data-i18n="role_sfx">Sound effects</span></div>
+        <div><p data-i18n="blank_desc">A game project featuring my sound effects work.</p>
+        <a class="ext" href="https://blank-game.itch.io/blank" target="_blank" rel="noopener noreferrer" data-i18n="link_itch">View on itch.io ↗</a></div>
+      </article>
+      <article class="row">
+        <div><h3>Totally Human</h3><span class="role" data-i18n="role_part">Audio participation</span></div>
+        <div><p data-i18n="human_desc">A first-person game full of unexpected situations, strange characters and suspicious moments.</p>
+        <a class="ext" href="https://kaufk.itch.io/totally-human" target="_blank" rel="noopener noreferrer" data-i18n="link_itch">View on itch.io ↗</a></div>
+      </article>
+      <article class="row">
+        <div><h3>Christmas Tree Simulator</h3><span class="role" data-i18n="role_part">Audio participation</span></div>
+        <div><p data-i18n="christmas_desc">A cozy game project.</p>
+        <a class="ext" href="https://store.steampowered.com/app/5141830/Christmas_Tree_Simulator/" target="_blank" rel="noopener noreferrer" data-i18n="link_steam">View on Steam ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="platforms" class="page" role="tabpanel" aria-labelledby="tab-platforms">
+    <div class="page-head">
+      <h2 data-i18n="platforms_title">Platforms</h2>
+      <p data-i18n="platforms_sub">Listen to my beats and music on these platforms.</p>
+    </div>
+    <div class="list">
+      <a class="platform" href="https://on.soundcloud.com/Qscum2rJpWQlpoEhK5" target="_blank" rel="noopener noreferrer"><span class="name">SoundCloud</span><span class="go" data-i18n="listen">Listen ↗</span></a>
+      <a class="platform" href="https://audiomack.com/ovinimaluco" target="_blank" rel="noopener noreferrer"><span class="name">Audiomack</span><span class="go" data-i18n="listen">Listen ↗</span></a>
+      <a class="platform" href="https://youtube.com/@viniciusbarbosa-q8h?si=1sa4TMcVC2PTXyYR" target="_blank" rel="noopener noreferrer"><span class="name">YouTube</span><span class="go" data-i18n="watch">Watch ↗</span></a>
+    </div>
+  </section>
+
+  <footer>© 2026 Vinícius Barbosa. <span data-i18n="rights">All rights reserved.</span></footer>
+</main>
+
 <script>
 const translations={
 en:{
-nav_home:"Home",nav_game:"Game Audio",nav_composition:"Music Composition",nav_production:"Beats & Production",nav_platforms:"Platforms",
-role:"Composer · Sound Designer · Music Producer",intro:"Composition, sound design and music production for games, films and other creative projects.",
-about_title:"About",about_text:"Composer and music producer specializing in experimental, classical and modern soundtracks, as well as Brazilian rhythms. I create music for different styles and projects, always seeking to build a unique sonic identity.",
-areas_title:"Areas of work",area_game_tag:"Interactive audio",area_game_title:"Game Audio & Sound Design",area_game_text:"Sound design and sound effects, alongside music for game experiences.",
-area_score_tag:"Original music",area_score_title:"Music Composition",area_score_text:"Game soundtracks, film and short-film scores, ambient music and Brazilian music.",
-area_prod_tag:"Music production",area_prod_title:"Beats & Music Production",area_prod_text:"Arrangement, recording, mixing and finalization of musical compositions.",
-projects_preview_title:"Selected projects",projects_preview_text:"Explore the game projects and audio work in the Game Audio section, or listen to music through the platforms page.",
-game_intro_title:"Game Audio & Sound Design",game_intro_text:"Projects involving game composition, sound effects and audio participation.",
-reso_desc:"A game project featuring my sound composition and participation.",
-dead_desc:"Game developed by <strong>Itallo Casimiro</strong> from <strong>Game Chip's Studios</strong>, in which I participated as a composer. A casino and Wild West themed roguelike based on cards and dice rolls.",
-dead_link:"View on itch.io ↗",blank_desc:"Game project featuring my sound effects work.",blank_link:"View on itch.io ↗",
-human_desc:"A first-person game full of unexpected situations, strange characters and suspicious moments. I participated in this project.",human_link:"View on itch.io ↗",
-christmas_desc:"A cozy game project I participated in.",christmas_link:"View on Steam ↗",
-composition_title:"Music Composition",composition_intro:"Composition for different styles and projects, with a focus on building a distinct sonic identity.",
-comp_1_tag:"Brazilian music",comp_1_title:"Brazilian Music",comp_1_text:"Composition and arrangements inspired by the richness of Brazilian musical rhythms, combining tradition and modernity.",
-comp_2_tag:"Games",comp_2_title:"Game Soundtracks",comp_2_text:"Dynamic music for menus, exploration, combat, suspense, romance and cinematic cutscenes.",
-comp_3_tag:"Film",comp_3_title:"Film & Short Scores",comp_3_text:"Composition aimed at enhancing emotions and supporting visual storytelling.",
-comp_4_tag:"Atmosphere",comp_4_title:"Ambient Music",comp_4_text:"Immersive tracks for environments, meditation, exploration and interactive experiences.",
-production_title:"Beats & Music Production",production_text:"Music production work, including arrangement, recording, mixing and finalization of compositions.",soundcloud_title:"Listen to my productions",production_platforms_text:"Find my music and productions on the platforms below.",
-platforms_title:"Platforms",platforms_text:"Listen to my work and follow my productions on these platforms.",listen:"Listen ↗",visit_channel:"Visit channel ↗",rights:"All rights reserved."
+nav_home:"Home",nav_projects:"Projects",nav_platforms:"Platforms",
+hero_title:"Music, beats and sound design.",hero_lead:"I'm Vinícius Barbosa. I compose, produce and design sound for games, films and other creative projects.",
+cta_projects:"See my projects",cta_listen:"Listen to my music",
+areas_title:"What I do",areas_sub:"Three areas, so you can quickly find what your project needs.",
+a1_title:"Music composition",a1_text:"Soundtracks for games, films and short films, and original music in different styles: experimental, classical, modern, ambient and Brazilian rhythms.",
+a2_title:"Beats",a2_text:"Original beats and music production, from arrangement and recording to mixing and finishing.",
+a3_title:"Sound design & SFX",a3_text:"Sound effects and sound design that give games and other projects their own sonic identity.",
+contact_title:"Contact",contact_sub:"Tell me about your project and what you need.",
+projects_title:"Projects",projects_sub:"Games I worked on, with my role in each one.",
+role_comp:"Composition",role_sfx:"Sound effects",role_part:"Audio participation",
+dead_desc:"Developed by <strong>Itallo Casimiro</strong> of <strong>Game Chip's Studios</strong>. A casino and Wild West roguelike based on cards and dice rolls.",
+reso_desc:"A game project with my sound composition and participation.",blank_desc:"A game project featuring my sound effects work.",
+human_desc:"A first-person game full of unexpected situations, strange characters and suspicious moments.",christmas_desc:"A cozy game project.",
+link_itch:"View on itch.io ↗",link_steam:"View on Steam ↗",link_site:"Open the game ↗",
+platforms_title:"Platforms",platforms_sub:"Listen to my beats and music on these platforms.",listen:"Listen ↗",watch:"Watch ↗",rights:"All rights reserved."
 },
 pt:{
-nav_home:"Início",nav_game:"Áudio para Games",nav_composition:"Composição Musical",nav_production:"Beats e Produção",nav_platforms:"Plataformas",
-role:"Compositor · Sound Designer · Produtor Musical",intro:"Composição, design sonoro e produção musical para jogos, filmes e outros projetos criativos.",
-about_title:"Sobre",about_text:"Compositor e produtor musical especializado em trilhas sonoras experimentais, clássicas e modernas, além de ritmos brasileiros. Crio músicas para diferentes estilos e projetos, buscando sempre construir uma identidade sonora única.",
-areas_title:"Áreas de atuação",area_game_tag:"Áudio interativo",area_game_title:"Áudio para Games & Design Sonoro",area_game_text:"Design sonoro e efeitos sonoros, além de música para experiências em jogos.",
-area_score_tag:"Música original",area_score_title:"Composição Musical",area_score_text:"Trilhas para jogos, filmes e curtas, ambient music e música brasileira.",
-area_prod_tag:"Produção musical",area_prod_title:"Beats & Produção Musical",area_prod_text:"Arranjo, gravação, mixagem e finalização de composições musicais.",
-projects_preview_title:"Projetos selecionados",projects_preview_text:"Explore os projetos de jogos e trabalhos de áudio na seção Áudio para Games, ou ouça minhas músicas na página de plataformas.",
-game_intro_title:"Áudio para Games & Design Sonoro",game_intro_text:"Projetos envolvendo composição para jogos, efeitos sonoros e participação em áudio.",
-reso_desc:"Projeto de jogo que contou com minha composição sonora e participação.",
-dead_desc:"Jogo desenvolvido por <strong>Itallo Casimiro</strong>, da <strong>Game Chip's Studios</strong>, no qual participei como compositor. Um roguelike com temática de cassino e Velho Oeste, baseado em cartas e rolagens de dados.",
-dead_link:"Ver no itch.io ↗",blank_desc:"Projeto de jogo que contou com meu trabalho em efeitos sonoros.",blank_link:"Ver no itch.io ↗",
-human_desc:"Um jogo em primeira pessoa com situações inesperadas, personagens estranhos e momentos suspeitos. Participei deste projeto.",human_link:"Ver no itch.io ↗",
-christmas_desc:"Projeto de cozy game do qual participei.",christmas_link:"Ver na Steam ↗",
-composition_title:"Composição Musical",composition_intro:"Composição para diferentes estilos e projetos, com foco na construção de uma identidade sonora própria.",
-comp_1_tag:"Música brasileira",comp_1_title:"Música Brasileira",comp_1_text:"Composição e arranjos inspirados na riqueza dos ritmos musicais brasileiros, unindo tradição e modernidade.",
-comp_2_tag:"Jogos",comp_2_title:"Trilhas para Jogos",comp_2_text:"Música dinâmica para menus, exploração, combate, suspense, romance e cenas cinematográficas.",
-comp_3_tag:"Cinema",comp_3_title:"Trilhas para Filmes e Curtas",comp_3_text:"Composição voltada a reforçar emoções e acompanhar a narrativa visual.",
-comp_4_tag:"Atmosfera",comp_4_title:"Ambient Music",comp_4_text:"Faixas imersivas para ambientes, meditação, exploração e experiências interativas.",
-production_title:"Beats & Produção Musical",production_text:"Trabalho de produção musical, incluindo arranjo, gravação, mixagem e finalização de composições.",soundcloud_title:"Ouça minhas produções",production_platforms_text:"Encontre minhas músicas e produções nas plataformas abaixo.",
-platforms_title:"Plataformas",platforms_text:"Ouça meus trabalhos e acompanhe minhas produções nestas plataformas.",listen:"Ouvir ↗",visit_channel:"Visitar canal ↗",rights:"Todos os direitos reservados."
+nav_home:"Início",nav_projects:"Projetos",nav_platforms:"Plataformas",
+hero_title:"Música, beats e design sonoro.",hero_lead:"Sou Vinícius Barbosa. Componho, produzo e crio sons para jogos, filmes e outros projetos criativos.",
+cta_projects:"Ver meus projetos",cta_listen:"Ouvir minha música",
+areas_title:"O que eu faço",areas_sub:"Três áreas, para você encontrar rápido o que seu projeto precisa.",
+a1_title:"Composição musical",a1_text:"Trilhas sonoras para jogos, filmes e curtas, e músicas originais em diferentes estilos: experimental, clássico, moderno, ambient e ritmos brasileiros.",
+a2_title:"Beats",a2_text:"Beats originais e produção musical, do arranjo e da gravação até a mixagem e a finalização.",
+a3_title:"Sound design e SFX",a3_text:"Efeitos sonoros e design sonoro que dão identidade própria a jogos e outros projetos.",
+contact_title:"Contato",contact_sub:"Conte sobre o seu projeto e o que você precisa.",
+projects_title:"Projetos",projects_sub:"Jogos em que trabalhei, com a minha função em cada um.",
+role_comp:"Composição",role_sfx:"Efeitos sonoros",role_part:"Participação no áudio",
+dead_desc:"Desenvolvido por <strong>Itallo Casimiro</strong>, da <strong>Game Chip's Studios</strong>. Um roguelike de cassino e Velho Oeste, baseado em cartas e rolagens de dados.",
+reso_desc:"Projeto de jogo com minha composição sonora e participação.",blank_desc:"Projeto de jogo que conta com meu trabalho em efeitos sonoros.",
+human_desc:"Um jogo em primeira pessoa cheio de situações inesperadas, personagens estranhos e momentos suspeitos.",christmas_desc:"Um projeto de cozy game.",
+link_itch:"Ver no itch.io ↗",link_steam:"Ver na Steam ↗",link_site:"Abrir o jogo ↗",
+platforms_title:"Plataformas",platforms_sub:"Ouça meus beats e músicas nestas plataformas.",listen:"Ouvir ↗",watch:"Assistir ↗",rights:"Todos os direitos reservados."
 },
 es:{
-nav_home:"Inicio",nav_game:"Audio para Videojuegos",nav_composition:"Composición Musical",nav_production:"Beats y Producción",nav_platforms:"Plataformas",
-role:"Compositor · Diseñador de Sonido · Productor Musical",intro:"Composición, diseño de sonido y producción musical para videojuegos, películas y otros proyectos creativos.",
-about_title:"Sobre mí",about_text:"Compositor y productor musical especializado en bandas sonoras experimentales, clásicas y modernas, además de ritmos brasileños. Creo música para diferentes estilos y proyectos, buscando siempre construir una identidad sonora única.",
-areas_title:"Áreas de trabajo",area_game_tag:"Audio interactivo",area_game_title:"Audio para Videojuegos y Diseño de Sonido",area_game_text:"Diseño de sonido y efectos sonoros, además de música para experiencias de videojuegos.",
-area_score_tag:"Música original",area_score_title:"Composición Musical",area_score_text:"Bandas sonoras para videojuegos, películas y cortometrajes, música ambiental y música brasileña.",
-area_prod_tag:"Producción musical",area_prod_title:"Beats y Producción Musical",area_prod_text:"Arreglos, grabación, mezcla y finalización de composiciones musicales.",
-projects_preview_title:"Proyectos seleccionados",projects_preview_text:"Explora los proyectos de videojuegos y trabajos de audio en la sección Audio para Videojuegos, o escucha mi música en la página de plataformas.",
-game_intro_title:"Audio para Videojuegos y Diseño de Sonido",game_intro_text:"Proyectos relacionados con composición para videojuegos, efectos de sonido y participación en audio.",
-reso_desc:"Proyecto de videojuego que contó con mi composición sonora y participación.",
-dead_desc:"Videojuego desarrollado por <strong>Itallo Casimiro</strong> de <strong>Game Chip's Studios</strong>, en el que participé como compositor. Un roguelike con temática de casino y Viejo Oeste, basado en cartas y tiradas de dados.",
-dead_link:"Ver en itch.io ↗",blank_desc:"Proyecto de videojuego que incluye mi trabajo en efectos de sonido.",blank_link:"Ver en itch.io ↗",
-human_desc:"Un juego en primera persona lleno de situaciones inesperadas, personajes extraños y momentos sospechosos. Participé en este proyecto.",human_link:"Ver en itch.io ↗",
-christmas_desc:"Proyecto de cozy game en el que participé.",christmas_link:"Ver en Steam ↗",
-composition_title:"Composición Musical",composition_intro:"Composición para diferentes estilos y proyectos, con enfoque en construir una identidad sonora propia.",
-comp_1_tag:"Música brasileña",comp_1_title:"Música Brasileña",comp_1_text:"Composición y arreglos inspirados en la riqueza de los ritmos musicales brasileños, uniendo tradición y modernidad.",
-comp_2_tag:"Videojuegos",comp_2_title:"Bandas Sonoras para Videojuegos",comp_2_text:"Música dinámica para menús, exploración, combate, suspenso, romance y escenas cinematográficas.",
-comp_3_tag:"Cine",comp_3_title:"Música para Películas y Cortos",comp_3_text:"Composición orientada a reforzar emociones y acompañar la narrativa visual.",
-comp_4_tag:"Atmósfera",comp_4_title:"Música Ambiental",comp_4_text:"Pistas envolventes para ambientes, meditación, exploración y experiencias interactivas.",
-production_title:"Beats y Producción Musical",production_text:"Trabajo de producción musical, incluyendo arreglos, grabación, mezcla y finalización de composiciones.",soundcloud_title:"Escucha mis producciones",production_platforms_text:"Encuentra mi música y mis producciones en las siguientes plataformas.",
-platforms_title:"Plataformas",platforms_text:"Escucha mi trabajo y sigue mis producciones en estas plataformas.",listen:"Escuchar ↗",visit_channel:"Visitar canal ↗",rights:"Todos los derechos reservados."
+nav_home:"Inicio",nav_projects:"Proyectos",nav_platforms:"Plataformas",
+hero_title:"Música, beats y diseño de sonido.",hero_lead:"Soy Vinícius Barbosa. Compongo, produzco y diseño sonido para videojuegos, películas y otros proyectos creativos.",
+cta_projects:"Ver mis proyectos",cta_listen:"Escuchar mi música",
+areas_title:"Qué hago",areas_sub:"Tres áreas, para que encuentres rápido lo que tu proyecto necesita.",
+a1_title:"Composición musical",a1_text:"Bandas sonoras para videojuegos, películas y cortometrajes, y música original en distintos estilos: experimental, clásico, moderno, ambient y ritmos brasileños.",
+a2_title:"Beats",a2_text:"Beats originales y producción musical, desde el arreglo y la grabación hasta la mezcla y la finalización.",
+a3_title:"Diseño de sonido y SFX",a3_text:"Efectos de sonido y diseño sonoro que dan identidad propia a videojuegos y otros proyectos.",
+contact_title:"Contacto",contact_sub:"Cuéntame sobre tu proyecto y lo que necesitas.",
+projects_title:"Proyectos",projects_sub:"Videojuegos en los que trabajé, con mi función en cada uno.",
+role_comp:"Composición",role_sfx:"Efectos de sonido",role_part:"Participación en el audio",
+dead_desc:"Desarrollado por <strong>Itallo Casimiro</strong>, de <strong>Game Chip's Studios</strong>. Un roguelike de casino y Viejo Oeste, basado en cartas y tiradas de dados.",
+reso_desc:"Proyecto de videojuego con mi composición sonora y participación.",blank_desc:"Proyecto de videojuego que incluye mi trabajo en efectos de sonido.",
+human_desc:"Un juego en primera persona lleno de situaciones inesperadas, personajes extraños y momentos sospechosos.",christmas_desc:"Un proyecto de cozy game.",
+link_itch:"Ver en itch.io ↗",link_steam:"Ver en Steam ↗",link_site:"Abrir el juego ↗",
+platforms_title:"Plataformas",platforms_sub:"Escucha mis beats y mi música en estas plataformas.",listen:"Escuchar ↗",watch:"Ver ↗",rights:"Todos los derechos reservados."
 }};
-function showPage(id,button){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===button));window.scrollTo({top:0,behavior:'smooth'});}
-function setLanguage(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(translations[lang]&&translations[lang][key])el.innerHTML=translations[lang][key];});}
+
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',String(t.id==='tab-'+id)));
+  window.scrollTo({top:0});
+}
+function setLanguage(lang){
+  document.documentElement.lang=lang;
+  document.getElementById('langSelect').value=lang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const v=translations[lang]&&translations[lang][el.dataset.i18n];
+    if(v)el.innerHTML=v;
+  });
+}
+(function drawWave(){
+  const svg=document.getElementById('wave'),n=96;let out='';
+  for(let i=0;i<n;i++){
+    const t=i/n;
+    const h=8+70*Math.abs(Math.sin(t*9.4)*0.55+Math.sin(t*23.1+1.3)*0.3+Math.sin(t*3.1)*0.15);
+    const x=i*10,y=(84-h)/2;
+    out+='<rect class="'+(i>=34&&i<62?'hi':'')+'" x="'+x+'" y="'+y.toFixed(1)+'" width="5" height="'+h.toFixed(1)+'" rx="2.5"/>';
+  }
+  svg.innerHTML=out;
+})();
+const browser=(navigator.language||'en').slice(0,2);
+setLanguage(translations[browser]?browser:'en');
 </script>
 </body>
 </html>
